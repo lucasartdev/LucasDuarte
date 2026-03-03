@@ -8,7 +8,7 @@
 
 ###
 
-<p align="left">Meu objetivo é continuar aprendendo tecnologias e desenvolvendo novos aplicativos.<br>Minhas principais tecnologias são React, Typescript, Javascript, HTML e CSS...<br>Sempre tento ser uma pessoa educada e respeitosa, e adoro interagir com novas pessoas e compartilhar minha história.</p>
+<p align="left">Meu objetivo é continuar aprendendo tecnologias e desenvolvendo novos aplicativos.<br>Minhas principais tecnologias são React, Javascript, HTML e CSS...<br>Sempre tento ser uma pessoa educada e respeitosa, e adoro interagir com novas pessoas e compartilhar minha história.</p>
 
 ###
 
